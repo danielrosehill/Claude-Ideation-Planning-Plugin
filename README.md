@@ -6,6 +6,8 @@ Claude Code plugin for ideation and planning workflows — capture, evaluate, ra
 
 Part of the [danielrosehill Claude Code marketplace](https://github.com/danielrosehill/Claude-Code-Plugins).
 
+> **Generating options lives in [`brainstorm`](https://github.com/danielrosehill/Brainstorm)** (context-aware lists of N ideas, career and tool variants, tick-box form to pick). This plugin takes it from there: capture, evaluate, rank, simulate, plan.
+
 > **Decision analysis moved out (v1.1.0).** The `decision-analyze` command and `decision-framework` workspace variant have been migrated to the standalone [`decision-evaluation-framework`](https://github.com/danielrosehill/Claude-Decision-Evaluation-Framework-Plugin) plugin, which expands the original seven frameworks to twenty, adds parallel multi-lens orchestration, Typst PDF rendering, and Google Drive export. This plugin's scope returns to ideation, evaluation, ranking, and simulation.
 
 ## What you get
