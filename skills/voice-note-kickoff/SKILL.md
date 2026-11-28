@@ -56,6 +56,15 @@ First run: 2026-11-17, repo `Roaming-Dictation-Mic-Hub`.
 
 ## 2. Clean the audio (public repos)
 
+**Raw source (WAV/AIFF, often 1 GB+ for an hour):** run `transcription-pipeline:convert-raw` on it first. It folds
+dual-mono phone stereo to mono after measuring that the channels match, and writes a lossless FLAC master plus its
+checks. Make every other copy from that master. GitHub caps files at 100 MB, so commit a 64 kbps mono MP3 or the
+Opus copy, never the master. If the note should also become a dataset sample, the master goes there (e.g.
+`Annotated-Voice-Notes`, run with `disfluencies: true`). When the user says to keep pauses and add only a little EQ
+(as on 2026-11-28, note `Renter-Resilience-Book`), skip Sidon and use high-pass 80 Hz, -2 dB at 300 Hz, +2 dB at
+4 kHz, then a two-pass loudnorm. For notes over about 30 minutes, clean the transcript in parallel quarters and
+write one breakout file per outcome (book plan, account, plan, runbook) under `docs/breakouts/`.
+
 **Default for public repos: Sidon speech restoration on Modal, then loudness.** Sidon v0.1
 (`sarulab-speech/sidon-v0.1`) re-synthesises the voice at 48 kHz with no room or background left,
 which is a much bigger step up for phone recordings than EQ and compression. Use the Modal job from
