@@ -114,3 +114,8 @@ A full subject-scoped session, private, ending in something readable away from t
 ## Provenance
 
 Absorbs and deduplicates primitives from 15 source repos: Claude-Business-Idea-Evaluator, Claude-Decision-Evaluation-Framework, Claude-Github-Shortlister, Claude-Red-Team-Buyer, Conference-Simulation-Template, Debate-Mapper-Template, Feature-Ideas-Template, Idea-Capture-Template, Ideas-To-Reports-Template, Ideation-Runner-Template, Negotiation-Simulation-Template, Project-Ideas-Template, Project-Planning-Template, WIP-Idea-Template, Claude-Think-Tank.
+
+## Complementary plugins
+
+- [`brainstorm`](https://github.com/danielrosehill/Brainstorm): Brainstorm N ideas grounded in your context, then tick which to pursue: general, tools/plugins, career (companies,…
+- [`business-idea-eval`](https://github.com/danielrosehill/Claude-Business-Idea-Eval-Plugin): Evaluate, refine, and develop business ideas through structured lenses — VC review, TAM, B2B/B2C fit, assumptions,…
